@@ -13,7 +13,7 @@ Using Mbot Dynamic Campaign Engine modified by Miguel21, fly in an immersive dyn
 Use the DCE_Manager to install and choose which squadron you will fly for : New concept with one Campaign and the possibility to clone it to fly with one of the many aircrafts provided : some are active and will fly in the campaign as AI but others will wait for you to activate them ...
 New ScriptMods with many improvements and bug fixes (see PDF included)
 You can play this campaign in MP
-If you have questions or if you want to find more campaigns look here  : "https://forum.dcs.world/topic/162712-dce-campaigns/"
+If you have questions or if you want to find more campaigns look here  : "https://forum.dcs.world/topic/162712-dce-campaigns/" or Discord : https://discord.gg/hSbbHYN8en
 A DCE tutorial in french but with English subtitles can be found here : "https://www.youtube.com/watch?v=h0G52pcuzp0"
 Unlike most previous campaigns, NAM relies heavily on a large number of mods, allowing for greater immersion. The contribution of mods like Tete VWV's is invaluable, and the campaign is heavily reliant on it... thank you to him for adding all these essential elements. I also want to acknowledge the other creators and hope that future DCS updates don't break all of this. That's the risk you run when using so many mods...????
 
